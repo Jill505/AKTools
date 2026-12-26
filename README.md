@@ -37,7 +37,7 @@ AK_Language.cs
 - 提供30+以上預制菜，換背景淡入但出啥的自己看文件
 - Comm/賈維斯/指令表就是無敵的
 - 指令表文件看這裡 https://docs.google.com/spreadsheets/d/13CbEdT5DzEgsCP4hIabVHYeOoEpGpuYBxM1ea6hOn9E/edit?usp=sharing
-- 另外提供了一個網頁式編輯工具 //連結等github上線後補//
+- 另外提供了一個網頁式編輯工具 https://jill505.github.io/StoryManagerEditorWebsite/
 !! 請注意，理想情況下如果你想要在專案中為你的專案新增指令，那麼你應該自己複製一份指令表文件副本，並在其中紀錄 !!
 
 一些酷酷的2DVFX
