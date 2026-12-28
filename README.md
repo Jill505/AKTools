@@ -34,7 +34,7 @@ AK_Language.cs
 
 故事系統
 - 吃csv和指令表，看雲端範例，傻瓜式galgame maker
-- 提供30+以上預制菜，換背景淡入但出啥的自己看文件
+- 提供20+以上演出預制菜，換背景淡入但出啥的自己看文件
 - Comm/賈維斯/指令表就是無敵的
 - 指令表文件看這裡 https://docs.google.com/spreadsheets/d/13CbEdT5DzEgsCP4hIabVHYeOoEpGpuYBxM1ea6hOn9E/edit?usp=sharing
 - 另外提供了一個網頁式編輯工具 https://jill505.github.io/StoryManagerEditorWebsite/
